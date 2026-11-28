@@ -24,7 +24,7 @@ vim.diagnostic.config({
 
 vim.filetype.add({
 	extension = {
-		tpp = cpp,
+		tpp = "cpp",
 	},
 })
 
@@ -45,3 +45,4 @@ vim.cmd.colorscheme("betterSimple")
 require("config.lazy")
 require("settings.general")
 
+require("settings.web")
